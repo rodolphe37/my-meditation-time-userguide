@@ -1,36 +1,27 @@
+# Guide d'utilisation de My Meditation Time, publié par GitHub Pages (Jekyll).
+# README.md devient la page d'accueil (français), README_US.md la version anglaise.
+title: My Meditation Time
+description: Guide d'utilisation de l'application de méditation My Meditation Time.
+url: https://rodolphe37.github.io
+baseurl: /my-meditation-time-userguide
+lang: fr_FR
+logo: /assets/emblem.svg
+
+app_version: "2.2"
+app_url: https://my-meditation-time.fr
+site_url: https://my-meditation-time.org
+
 plugins:
-  - jemoji
+  - jekyll-relative-links
+  - jekyll-readme-index
+  - jekyll-default-layout
+  - jekyll-optional-front-matter
 
-head_scripts:
-  - /assets/js/my-javascript.js
+kramdown:
+  input: GFM
+  hard_wrap: false
 
-theme: jekyll-theme-cayman
-
-theme_color: "#7367ef"
-
-format: web
-
-favicon: favicon.ico
-
-use_logo: true
-
-github:
-  is_project_page: true
-
-logo: assets/logo512.png
-
-use_text_title: false
-
-search_in_topnav: true
-
-show_feedback: true
-
-feedback_email: rodolphe.a@gmail.com
-
-title: My Meditation Time # title to appear in nav bar and page meta
-
-description: Application simple et intuitive d’initiation et de pratique à la méditation! # Displays as site description meta tag for site
-
-copyright: 2021 rodolphe Augusto, Inc. # appears in footer
-
-# google_analytics:
+# Les anciennes captures (demo/) restent publiées : des liens extérieurs peuvent y pointer.
+exclude:
+  - " _includes"
+  - LICENSE

@@ -1,63 +1,90 @@
-<head>
-  {% if site.google_analytics %}
-  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', '{{ site.google_analytics }}');
-  </script>
-  {% endif %}
-  <meta charset="UTF-8">
-  <link rel="shortcut icon" href="{{ site.baseurl }}/favicon.ico?" type="image/x-icon">
-  <link rel="shortcut icon" type="image/png" href="{{ site.baseurl }}/icon-192x192.png">
-  <link rel="shortcut icon" sizes="192x192" href="{{ site.baseurl }}/icon-192x192.png">
-  <link rel="apple-touch-icon" href="{{ site.baseurl }}/icon-192x192.png">
-  {% seo %}
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content={{ site.theme_color | default: "#15787" }}>
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-  <script defer src="{{ site.baseurl }}/assets/js/my-javascript.js"></script>
-  <title>My Meditation Time</title>
-</head>
-<body>
-  <a id="skip-to-content" href="#content">Skip to the content.</a>
-  <header class="page-header" role="banner">
-    <h1 class="project-name">{{ page.title | default: site.title | default: site.github.repository_name }}</h1>
-    <img class="pictureLogo" src="{{ page.image | default: site.logo }}"
-      alt="{{ page.title | default: site.title | default: site.github.repository_name }}" class="project-name" />
-    <h2 class="project-tagline">{{ page.description | default: site.description | default: site.github.project_tagline
-      }}</h2>
-    {% if site.github.is_project_page %}
-    <a href="https://www.facebook.com/meditationwithamanohilot" target="new" class="btn">Facebook</a>
+{%- assign en = false -%}
+{%- if page.path contains "_US" -%}{%- assign en = true -%}{%- endif -%}
+<!doctype html>
+<html lang="{% if en %}en{% else %}fr{% endif %}">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f3ff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0e0a1c" media="(prefers-color-scheme: dark)" />
+    {% if en %}
+    <title>User guide · My Meditation Time</title>
+    <meta name="description" content="How to use My Meditation Time: sessions, ambient sounds, levels, badges, backup, reminders and settings." />
+    {% else %}
+    <title>Guide d'utilisation · My Meditation Time</title>
+    <meta name="description" content="Comment utiliser My Meditation Time : séances, sons d'ambiance, niveaux, badges, sauvegarde, rappels et réglages." />
     {% endif %}
-    {% if site.show_downloads %}
-    <a href="{{ site.github.zip_url }}" class="btn">Download .zip</a>
-    <a href="{{ site.github.tar_url }}" class="btn">Download .tar.gz</a>
-    {% endif %}
-  </header>
-  <main id="content" class="main-content" role="main">
-    {{ content }}
-      <button id='scroll-to-top'><img className="fa fa-angle-up" src="{{ site.baseurl }}/assets/top-button.png" alt="" /></button>
-    <footer class="site-footer">
-      <span class="site-footer-owner"><a href="{{ site.github.repository_url }}">{{ site.github.repository_name }}</a>
-        est maintenu par <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a>.</span>
-      {% if site.show_feedback %}
-      <li>
-        <a class="email" title="Faites moi part de vos retours" href="#"
-          onclick="javascript:window.location='mailto:{{site.feedback_email}}?subject={{site.uistring.feedback_subject_line}} feedback&body=J\'ai quelques commentaires concernant {{page.title}} : ' + window.location.href;">
-          <img class="envelope" src="{{ site.baseurl }}/assets/envelope.svg" />
-        </a>
-      <li>
+    <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" />
+    <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="My Meditation Time" />
+    <meta property="og:title" content="{% if en %}User guide{% else %}Guide d'utilisation{% endif %} · My Meditation Time" />
+    <meta property="og:image" content="{{ '/images/ciel-jour.webp' | absolute_url }}" />
+    <link rel="preload" href="{{ '/assets/fonts/fraunces-latin-soft-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="{{ '/assets/fonts/outfit-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="{{ '/assets/css/guide.css' | relative_url }}?v={{ site.time | date: '%s' }}" />
+  </head>
+  <body>
+    <a class="skip" href="#contenu">{% if en %}Skip to content{% else %}Aller au contenu{% endif %}</a>
+
+    <header class="bar">
+      <a class="brand" href="{% if en %}{{ '/README_US.html' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
+        <img src="{{ '/assets/emblem.svg' | relative_url }}" alt="" width="36" height="36" />
+        <span>My Meditation <em>Time</em></span>
+      </a>
+      <nav class="bar-links">
+        {% if en %}
+        <a href="{{ '/' | relative_url }}" lang="fr" hreflang="fr">FR</a>
+        <a class="btn-small" href="{{ site.app_url }}">Open the app</a>
+        {% else %}
+        <a href="{{ '/README_US.html' | relative_url }}" lang="en" hreflang="en">EN</a>
+        <a class="btn-small" href="{{ site.app_url }}">Ouvrir l'app</a>
         {% endif %}
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">{% if en %}User guide · version {{ site.app_version }}{% else %}Guide d'utilisation · version {{ site.app_version }}{% endif %}</p>
+        <h1>{% if en %}Meditate, <em>step by step</em>{% else %}Méditer, <em>pas à pas</em>{% endif %}</h1>
+        <p class="lead">
+          {% if en %}Everything you need to know about My Meditation Time: your first session, ambient sounds, levels and badges, backup, reminders and settings.{% else %}Tout ce qu'il faut savoir sur My Meditation Time : votre première séance, les sons d'ambiance, les niveaux et les badges, la sauvegarde, les rappels et les réglages.{% endif %}
+        </p>
+        <p class="hero-actions">
+          <a class="btn" href="{{ site.app_url }}">{% if en %}Open the app{% else %}Ouvrir l'app{% endif %} <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="{{ site.site_url }}">{% if en %}Website{% else %}Le site{% endif %}</a>
+        </p>
+        <ul class="ticks">
+          {% if en %}<li>Free</li><li>No account</li><li>Works offline</li><li>No ads</li>{% else %}<li>Gratuite</li><li>Sans compte</li><li>Hors ligne</li><li>Sans publicité</li>{% endif %}
+        </ul>
+      </div>
+      <figure class="hero-phone phone"><img src="{{ '/images/ciel-jour.webp' | relative_url }}" alt="{% if en %}The app home screen{% else %}L'accueil de l'app{% endif %}" width="390" height="844" /></figure>
+    </section>
+
+    <main id="contenu" class="doc">
+      {{ content }}
+    </main>
+
+    <footer class="foot">
+      <img src="{{ '/assets/emblem.svg' | relative_url }}" alt="" width="40" height="40" />
+      <p>
+        {% if en %}
+        <a href="{{ site.app_url }}">The app</a> · <a href="{{ site.site_url }}">Website</a> · <a href="{{ site.site_url }}/mentions-legales">Legal notice</a> · <a href="{{ site.site_url }}/cgu">Terms</a>
+        {% else %}
+        <a href="{{ site.app_url }}">L'application</a> · <a href="{{ site.site_url }}">Le site</a> · <a href="{{ site.site_url }}/mentions-legales">Mentions légales</a> · <a href="{{ site.site_url }}/cgu">CGU</a>
+        {% endif %}
+      </p>
+      <p class="muted">© {{ site.time | date: "%Y" }} Rodolphe Augusto · My Meditation Time {{ site.app_version }}</p>
     </footer>
-    <br />
-   <div class="copyright">
-      {% if site.copyright %}
-      <p>{{site.copyright}}</p>
-      {% endif %}
-   </div>
-  </main>
-</body>
+    <a class="top" href="#contenu" aria-label="{% if en %}Back to top{% else %}Haut de page{% endif %}">↑</a>
+    <script>
+      // Sur petit écran, les tableaux deviennent des cartes : chaque cellule reprend l'intitulé de sa colonne.
+      document.querySelectorAll(".doc table").forEach(function (table) {
+        var heads = Array.prototype.map.call(table.querySelectorAll("thead th"), function (th) { return th.textContent.trim(); });
+        table.querySelectorAll("tbody tr").forEach(function (tr) {
+          Array.prototype.forEach.call(tr.children, function (td, i) { if (heads[i]) td.setAttribute("data-label", heads[i]); });
+        });
+      });
+    </script>
+  </body>
 </html>
