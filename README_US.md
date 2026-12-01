@@ -1,478 +1,362 @@
+# User guide · My Meditation Time 2.2
+
+🇫🇷 [Version française](README.md) · 🌐 [Open the app](https://my-meditation-time.fr) · 🪷 [Website](https://my-meditation-time.org)
+
+My Meditation Time is a **free** meditation app with **no account** and **no ads**, for adults and children alike. It offers a soothing timer, 43 ambient sounds that unlock as you practise, a level-based progression, tips to get started and a corner for 3 to 10 year olds.
+
+It runs in the browser of any phone, tablet or computer, and installs on the home screen like a regular app.
+
+> **The app is in French.** In this guide, on-screen labels are quoted in French, followed by their meaning in English, so you can find them easily.
+
+<ul class="toc">
+  <li><a href="#getting-started">Getting started</a></li>
+  <li><a href="#install">Installing the app</a></li>
+  <li><a href="#home">The home screen</a></li>
+  <li><a href="#session">A meditation session</a></li>
+  <li><a href="#sounds">Ambient sounds</a></li>
+  <li><a href="#progress">Levels and badges</a></li>
+  <li><a href="#learn">Learning to meditate</a></li>
+  <li><a href="#kids">The kids' corner</a></li>
+  <li><a href="#profile">Your profile and history</a></li>
+  <li><a href="#settings">Settings</a></li>
+  <li><a href="#backup">Backup and changing devices</a></li>
+  <li><a href="#reminder">The daily reminder</a></li>
+  <li><a href="#updates">Updates</a></li>
+  <li><a href="#faq">Frequently asked questions</a></li>
+</ul>
+
+<a id="getting-started"></a>
+
+## Getting started
+
+Open **[my-meditation-time.fr](https://my-meditation-time.fr)**. Nothing to download, nothing to sign up for: the app is ready straight away.
+
+1. **The loading screen**: a starry sky greets you each time you open the app, while everything gets ready. The version number is shown at the very bottom. You can turn this screen off in the settings.
+2. **The welcome sheet**: the first time, a short introduction sums up the app and asks for your first name. It is optional and only used to greet you.
+3. **Off you go**: tap « Commencer » (Start), then the « Méditer » (Meditate) button on the home screen.
+
+<div class="shots">
+  <figure><img src="images/chargement.webp" alt="Loading screen with the starry sky" loading="lazy"><figcaption>The loading screen</figcaption></figure>
+  <figure><img src="images/bienvenue.webp" alt="Welcome sheet with the first name field" loading="lazy"><figcaption>The welcome sheet</figcaption></figure>
+</div>
+
+> **Your data stays with you.** Your sessions are stored on your device, not on a server. Only the features you turn on yourself talk to the server: the encrypted [backup](#backup) and the [daily reminder](#reminder).
+
+<a id="install"></a>
+
+## Installing the app
+
+Once installed, the app opens full screen from its icon, works offline and can send you the daily reminder. No app store is involved and it only takes a few seconds.
+
+### On Android (Chrome, Edge, Samsung Internet…)
+
+A few moments after opening the app, an « Installez l'application » (Install the app) card appears at the bottom of the screen. Tap « Installer » (Install) and confirm. The My Meditation Time icon joins your apps.
+
+The card stays until you install the app or close it with the cross. Once closed, it does not come back by itself. You can still install the app from Settings → « Application » → « Installer l'app », or from the browser's ⋮ menu (« Install app » or « Add to home screen »).
+
+### On iPhone and iPad (Safari)
+
+Safari has no install button, so the card shows you what to do:
+
+1. tap Safari's **Share** button (the square with an arrow pointing up),
+2. then **« Add to Home Screen »**,
+3. and finally **Add**.
+
+<div class="shots">
+  <figure><img src="images/installer-android.webp" alt="Install card on Android with the Install button" loading="lazy"><figcaption>On Android: an Install button</figcaption></figure>
+  <figure><img src="images/installer-iphone.webp" alt="Install card on iPhone explaining Share then Add to Home Screen" loading="lazy"><figcaption>On iPhone: the steps to follow</figcaption></figure>
+</div>
+
+### On a computer (Windows, Mac, Linux)
+
+In Chrome or Edge, click the install icon on the right of the address bar (a screen with an arrow), or use the ⋮ menu → **Install My Meditation Time**. The app then opens in its own window.
+
+### Uninstalling
+
+- **Android**: long-press the icon → **Uninstall** (or drag the icon to « Uninstall »).
+- **iPhone / iPad**: long-press the icon → **Remove App**.
+- **Computer**: open the app, ⋮ menu at the top of its window → **Uninstall My Meditation Time**.
+
+> Uninstalling the app also erases your sessions from that device. Turn on the [backup](#backup) or export your history first.
+
+<a id="home"></a>
+
+## The home screen
+
+The home screen greets you according to the time of day, under a **sky that changes with the hour**: dawn, day, dusk and night.
+
+<div class="shots">
+  <figure><img src="images/ciel-aube.webp" alt="Home screen at dawn" loading="lazy"><figcaption>Dawn (5 am – 9 am)</figcaption></figure>
+  <figure><img src="images/ciel-jour.webp" alt="Home screen during the day" loading="lazy"><figcaption>Day (9 am – 5 pm)</figcaption></figure>
+  <figure><img src="images/ciel-crepuscule.webp" alt="Home screen at dusk" loading="lazy"><figcaption>Dusk (5 pm – 9 pm)</figcaption></figure>
+  <figure><img src="images/ciel-nuit.webp" alt="Home screen at night" loading="lazy"><figcaption>Night (9 pm – 5 am)</figcaption></figure>
+</div>
+
+From top to bottom:
+
+- **Top right**: the sun / moon button switches between light and dark mode, and your photo (or initial) opens your profile.
+- **The emblem**, in the middle of the sky. Tap it for a little animation; you can change it in your profile.
+- **Your level**: tap « Niveau … » (Level) to see your progress and what the next level unlocks.
+- **The « Méditer » button** (Meditate) starts a new session with the chosen duration. The chips just below (3, 5, 10, 15, 20 or 30 min) change the duration in one tap.
+- **Your figures**: days in a row, time meditated this week and number of sessions.
+- **« Vos 7 derniers jours »** (Your last 7 days): a chart of the minutes meditated each day, with your best streak.
+- **The ambient sound** chosen for your sessions, and shortcuts to « Pourquoi méditer » (Why meditate), « Comment méditer » (How to meditate) and the kids' corner.
+
+<div class="shots">
+  <figure><img src="images/accueil-clair.webp" alt="Home screen with the Meditate button and quick durations" loading="lazy"><figcaption>Meditate in one tap</figcaption></figure>
+  <figure><img src="images/accueil-bas.webp" alt="Bottom of the home screen with figures and the weekly chart" loading="lazy"><figcaption>Your figures and your week</figcaption></figure>
+</div>
+
+The bottom bar takes you everywhere: « Accueil » (Home), « Sons » (Sounds), the central **Meditate** button (the lotus), « Apprendre » (Learn) and « Profil » (Profile).
+
+When you open the app, a short note may also greet you: « Bravo pour votre assiduité ! » (Well done for keeping it up!) when you meditate regularly, or « Content de vous revoir » (Good to see you again) after a break.
+
+<a id="session"></a>
+
+## A meditation session
+
+### Setting up
+
+Tap **Méditer** (on the home screen or the lotus in the bottom bar) to open « Nouvelle séance » (New session):
+
+- **« Durée »** (Duration): from 1 to 120 minutes. Use the − and + buttons, the slider, or a ready-made duration (3 to 60 min).
+- **« Son d'ambiance »** (Ambient sound): tap the row to pick a sound from the library, or the cross to meditate in silence.
+- **« Affichage »** (Display): « Temps restant » (time left, a countdown) or « Pourcentage » (percentage of the session completed).
+- **« Cloche de fin »** (End bell): a soft sound marks the end of the session.
+
+Then tap **« Commencer »** (Start).
+
+<div class="shots">
+  <figure><img src="images/seance-preparer.webp" alt="New session screen with duration, sound and display" loading="lazy"><figcaption>Setting up the session</figcaption></figure>
+  <figure><img src="images/seance-en-cours.webp" alt="Session in progress showing the time left" loading="lazy"><figcaption>Time left</figcaption></figure>
+  <figure><img src="images/seance-pourcentage.webp" alt="Session in progress shown as a percentage" loading="lazy"><figcaption>Or percentage completed</figcaption></figure>
+</div>
+
+### During the session
+
+- The screen switches to an immersive view, with a gently growing circle.
+- **Tap the number** to switch between time left and percentage.
+- The central button **pauses** and resumes the session; the slider sets the ambient sound **volume**.
+- The square button **stops** the session (after confirmation). A session stopped before the end is not recorded.
+- **The screen stays on** for the whole session: your phone won't go to sleep.
+- If you leave the app midway, the session waits for you **paused** when you come back.
+
+### At the end
+
+The bell rings and the « Séance terminée » (Session complete) screen appears, with your days in a row, your number of sessions and what is left before the next level. The session is added to your history.
+
+When a session takes you past a milestone, a celebration shows your **new level** and the sounds it unlocks.
+
+<div class="shots">
+  <figure><img src="images/seance-terminee.webp" alt="Session complete screen, Bravo namasté" loading="lazy"><figcaption>Session complete</figcaption></figure>
+  <figure><img src="images/nouveau-niveau.webp" alt="New level Intermédiaire, new sounds unlocked" loading="lazy"><figcaption>A new level</figcaption></figure>
+</div>
+
+<a id="sounds"></a>
+
+## Ambient sounds
+
+The **« Sons »** (Sounds) tab gathers 43 ambiences in four families. **Tap a sound** to choose it for your sessions, or its **play** button to listen first. The slider at the top sets the volume, and « Silence » lets you meditate without sound. The « Méditer avec … » (Meditate with …) button starts a session with the chosen sound right away.
+
+| Family | Sounds | Available |
+|---|---|---|
+| **Nature** | 16 ambiences: beach, desert, forest, birds, night, tropical, river, cave, mountain, pond, waterfall, volcano, mill, fire, rain, storm | From the start |
+| **Mantras** | 9 traditional chants: Om Namah Shivaya, Dhyan Mantra, Hare Krishna (flute), Omkar… | Intermediate level |
+| **Frequencies** | 9 solfeggio frequencies from 174 to 852 Hz (deep sleep, inner healing…) | Confirmed level |
+| **Advanced frequencies** | 9 deep frequencies from 174 to 963 Hz | Expert level |
+
+While a family is locked, a padlock shows the level to reach and the number of sessions left.
+
+<div class="shots">
+  <figure><img src="images/sons.webp" alt="Ambient sound library" loading="lazy"><figcaption>The library</figcaption></figure>
+  <figure><img src="images/sons-niveaux.webp" alt="Frequencies family locked until the Confirmed level" loading="lazy"><figcaption>Sounds to unlock</figcaption></figure>
+</div>
+
+<a id="progress"></a>
+
+## Levels and badges
+
+### Four levels
+
+Every completed session moves you forward. Your lotus grows at each level, and new sounds unlock.
+
+| Level | Reached at | Unlocks |
+|---|---|---|
+| **Débutant** (Beginner) | 1st session | nature sounds |
+| **Intermédiaire** (Intermediate) | 61st session | mantras |
+| **Confirmé** (Confirmed) | 121st session | frequencies |
+| **Expert** | 361st session | advanced frequencies |
+
+In your profile, the **« Niveaux »** (Levels) path shows how far you have come. Tap a shield to see when you earned it, or how many sessions are left.
+
+<div class="shots">
+  <figure><img src="images/profil-niveaux.webp" alt="Levels path in the profile" loading="lazy"><figcaption>The levels path</figcaption></figure>
+  <figure><img src="images/profil-ecusson.webp" alt="Details of the current Intermédiaire level" loading="lazy"><figcaption>A level in detail</figcaption></figure>
+</div>
+
+### Three badges
+
+| Badge | How to earn it |
+|---|---|
+| 🔥 **« Assiduité »** (Consistency) | Meditate at least every other day: the badge shines as long as your last session is less than 48 hours old. |
+| 🌊 **« Curiosité auditive »** (Curious ears) | Do at least half of your sessions with an ambient sound. |
+| 🎓 **« Bon élève »** (Good student) | Read 6 of the 8 detailed tips in « Comment méditer » (How to meditate). |
+
+The badges are at the bottom of your profile, with your level and your progress towards the next one. Consistency and Curious ears follow your practice: they fade if you slow down, and light up again when you pick it back up.
+
+<div class="shots">
+  <figure><img src="images/profil-badges.webp" alt="Consistency, Curious ears and Good student badges" loading="lazy"><figcaption>Your badges</figcaption></figure>
+</div>
+
+<a id="learn"></a>
+
+## Learning to meditate
+
+The **« Apprendre »** (Learn) tab has two parts:
+
+- **« Les bienfaits »** (Benefits): the 13 main benefits of meditation (focus, stress, sleep, memory, blood pressure…). Tap « Lire l'article » (Read the article) for a full article with exercises to try.
+- **« Les étapes »** (Steps): 8 steps to get started, from choosing a quiet place to welcoming your thoughts. Each step has detailed tips; a tick shows the ones you have read, and reading 6 of them earns you the **Good student** badge.
+
+<div class="shots">
+  <figure><img src="images/apprendre-pourquoi.webp" alt="The 13 benefits of meditation" loading="lazy"><figcaption>The benefits</figcaption></figure>
+  <figure><img src="images/apprendre-article.webp" alt="Article about stress with an exercise" loading="lazy"><figcaption>A full article</figcaption></figure>
+  <figure><img src="images/apprendre-comment.webp" alt="The 8 steps to meditate" loading="lazy"><figcaption>The steps</figcaption></figure>
+  <figure><img src="images/apprendre-conseils.webp" alt="Detailed tips for deep breathing" loading="lazy"><figcaption>Detailed tips</figcaption></figure>
+</div>
+
+<a id="kids"></a>
+
+## The kids' corner
+
+Reachable from the home screen, the **« Espace enfants »** (Kids' corner) offers 3 to 10 year olds video meditations to learn to breathe, calm down and fall asleep. The 21 videos are sorted into 8 themes: stress, learning, with music, kindness, confidence, anger, sadness and sleep.
+
+They were all carefully chosen and are suitable for children. They are hosted by YouTube: this part needs an **internet connection**, and a video only loads when you tap play.
+
+<div class="shots">
+  <figure><img src="images/enfants.webp" alt="Kids' corner with themes and a video" loading="lazy"><figcaption>The kids' corner</figcaption></figure>
+</div>
+
+<a id="profile"></a>
+
+## Your profile and history
+
+The **« Profil »** (Profile) gathers everything about you:
+
+- **Your photo** (tap the circle to add one; it stays on your device) and **your first name**.
+- **« Partager »** (Share): send the app to your friends and family.
+- **« Emblème »** (Emblem): pick one of 31 emblems to show in the home screen sky.
+- **« Statistiques »** (Statistics): number of sessions, total time, current and best streak, first and last session dates, share of sessions with a sound.
+- **Levels** and **badges** (see [Levels and badges](#progress)).
+
+At the top of the screen, **« Historique »** (History) lists all your sessions, newest first and grouped by month: date, time, sound and duration.
+
+<div class="shots">
+  <figure><img src="images/profil.webp" alt="Profile with photo, first name and statistics" loading="lazy"><figcaption>The profile</figcaption></figure>
+  <figure><img src="images/emblemes.webp" alt="Choosing one of 31 emblems" loading="lazy"><figcaption>31 emblems to choose from</figcaption></figure>
+  <figure><img src="images/historique.webp" alt="Session history grouped by month" loading="lazy"><figcaption>The history</figcaption></figure>
+</div>
+
+<a id="settings"></a>
+
+## Settings
+
+Open them from your profile (**« Paramètres »** button, top right).
+
+| Section | What you can set |
+|---|---|
+| **« Apparence »** (Appearance) | **Auto** theme (follows your phone), **« Clair »** (Light) or **« Sombre »** (Dark), and the home screen emblem. |
+| **« Application »** | Install the app, if not done yet. |
+| **« Rappels »** (Reminders) | The [daily reminder](#reminder). |
+| **« Séance »** (Session) | Default duration, timer display, end bell and sound volume. |
+| **« Confort »** (Comfort) | Vibrations (light haptic feedback), reduced motion (for people sensitive to movement), loading screen at startup. |
+| **« Profil »** (Profile) | Your first name and photo. |
+| **« Sauvegarde »** (Backup) | The encrypted [automatic backup](#backup). |
+| **« Données »** (Data) | Export your history to a file, import a backup (without duplicates), clear the history. |
+| **« À propos »** (About) | The installed version, this guide and the author. |
+
+<div class="shots">
+  <figure><img src="images/parametres.webp" alt="Settings, appearance and application" loading="lazy"><figcaption>Appearance</figcaption></figure>
+  <figure><img src="images/parametres-seance.webp" alt="Session and comfort settings" loading="lazy"><figcaption>Session and comfort</figcaption></figure>
+  <figure><img src="images/parametres-apropos.webp" alt="Data and about with the version" loading="lazy"><figcaption>Data and version</figcaption></figure>
+</div>
+
+> **« Effacer l'historique »** (Clear history) deletes all your sessions from this device and resets your level. It cannot be undone: export your history first if you want to keep it.
+
+<a id="backup"></a>
+
+## Backup and changing devices
+
+### Automatic backup
+
+In **Settings → « Sauvegarde »**, tap **« Activer »** (Turn on). A copy of your sessions is then sent automatically after each session. It is **encrypted on your phone** before leaving it: the server can read neither your sessions nor your code.
+
+The app gives you a 16-character **recovery code** (XXXX-XXXX-XXXX-XXXX). It is the only key to your backup: **keep it safe**. You can copy it, or **print** a card with the code and the steps to follow. Without this code, nobody can recover the backup, not even the app's author.
+
+<div class="shots">
+  <figure><img src="images/parametres-sauvegarde.webp" alt="Automatic backup with the Turn on and Recover with my code buttons" loading="lazy"><figcaption>Turning on the backup</figcaption></figure>
+</div>
+
+### Getting your sessions back on a new device
+
+1. Open My Meditation Time on the new device.
+2. Go to **Settings → « Sauvegarde » → « Retrouver avec mon code »** (Recover with my code).
+3. Enter your code: your sessions come back. Sessions already on the device are merged with the backup, nothing is lost.
+
+Your devices then stay in sync: each one sends its new sessions and receives the others'.
+
+### Turning it off
+
+Tap **« Désactiver »** (Turn off): your sessions stay on the device. You can also erase the copy on the server; it can then no longer be recovered with your code.
+
+### Without a server: the file
+
+In **Settings → « Données »**, **« Exporter mon historique »** (Export my history) saves your sessions to a `.json` file, and **« Importer une sauvegarde »** (Import a backup) loads them back, on this device or another one.
+
+<a id="reminder"></a>
+
+## The daily reminder
+
+In **Settings → « Rappels »**, turn on **« Rappel du jour »** (Daily reminder) and choose the time. A gentle notification is sent every day at that time, **only if you haven't meditated yet**. The « Essayer » (Try) button sends a test notification.
+
+- Allow notifications when your browser asks. If you blocked them, turn them back on in the browser settings for this site.
+- **On iPhone and iPad**, notifications require the app to be [installed](#install) on the home screen and opened from its icon.
+
+<a id="updates"></a>
+
+## Updates
+
+The app **updates itself**. When a new version is available, a banner announces it, installs it and restarts the app. If you are in the middle of a session, the update waits until the end so nothing is interrupted.
+
+To check your version, look at the bottom of the loading screen or in **Settings → « À propos »**, which also tells you whether it is the latest one.
+
+<a id="faq"></a>
+
+## Frequently asked questions
+
+**Is it really free?**
+Yes, completely: no purchase, no subscription, no ads, no account.
+
+**Does the app work without internet?**
+Yes. Once opened a first time, everything works offline, even in airplane mode. Only the kids' corner (YouTube videos), the backup and the daily reminder need a connection.
+
+**I can't hear the end bell.**
+Check that « Cloche de fin » (End bell) is on (Settings → « Séance »), that your phone volume is up, and on iPhone that silent mode is off.
+
+**My phone goes to sleep during a session.**
+The app keeps the screen on for the whole session. If it still happens, check that battery saver is off, or update your browser.
+
+**I changed phones, how do I get my sessions back?**
+With your recovery code: **Settings → « Sauvegarde » → « Retrouver avec mon code »** (see [Backup](#backup)). If you exported a file, use **« Importer une sauvegarde »**.
+
+**I lost my recovery code.**
+It cannot be recovered: the backup is encrypted and only this code opens it. If the old device is still around, its sessions are still there: turn the backup off and on again to get a new code.
+
+**Are my sessions sent anywhere?**
+No, unless you turn on the backup, which is then encrypted on the device. All the details are in the [legal notice](https://my-meditation-time.org/mentions-legales).
+
+**How can I get in touch?**
+Through the contact form on the [website](https://my-meditation-time.org/#contact).
 
 ---
 
-[![Website](https://i.imgur.com/xSu6S5v.png)](https://rodolphe-augusto.fr)
-
----
-
-# User guide - English version - 🇬🇧
-
-
-🇫🇷 - Pour la version Française, cliquez [ICI](./README.md)
-
-
->***Some screenshots are in French, but the application is entirely in English.***
-
----
-
-## <img  style =" float: left; margin-top: 5px; margin-right: 22px " src="demo/logo-app3.svg" alt="drawing" height="60" width="60"/>My Meditation Time_V1.6.0
-
-
-
-A simple and intuitive meditation initiation and practice application for adults and children.
-
->***Compatible with Android, ChromeOS, Windows, Mac and Linux.***
-
-
-### :bookmark: With this application you can meditate in all simplicity, there are different presets (duration or/and ambient sound) available.
-
-## :heavy_exclamation_mark: Important information:
->**For best compatibility, please use the Chrome browser. (:heavy_exclamation_mark: This documentation was made on this browser)**
-
-## Quick Links
-
-[Online application](#computer-online-site)
-
-[App Overview](#overview-of-the-app)
-
-  - [Mobile phone](#mobile-phone)
-  - [Tablet](#tablet)
-  - [Computers](#computers)
-    - [Windows](#windows)
-    - [Mac](#mac)
-    - [Linux](#linux)
-
-[Install the application](#install-the-application)
-
-[Menu For quick access](#menu-for-quick-access)
-
-[Several levels](#several-levels)
-
-  - [Beginner](#beginner)
-
-  - [Intermediate](#intermediate)
-
-  - [Advanced](#advanced)
-
-  - [Expert](#expert)
-
-[Features](#features)
-
-  - [Why?](#why)
-
-  - [How?](#how)
-
-  - [The presets](#the-presets)
-
-  - [The session](#the-presets)
-
-  - [session history](#session-history)
-
-  - [Delete history](#delete-history)
-
-  - [Share the application with your friends](#share-the-application-with-your-friends)
-
-[Uninstall the application](#uninstall-the-application)
-
-[compatibility](#compatibilities)
-
-[Author](#bust_in_silhouette-author)
-
-[A word from the author](#large_blue_diamond-a-word-from-the-author)
-
-[Support the project](#sparkling_heart-support-the-project)
-
-[License](#scroll-licence)
-
-[My other projects](#my-other-projects)
-
----
-
-
-# :computer: online site
-
-
-**You can use the My Meditation Time application for FREE** **[HERE](https://my-meditation-time.us/)**,
-
----
-
-# Overview of the App.
-
->**:heavy_check_mark: It is a Progressive Web App (PWA)**
-
-## Mobile phone:
-
->![alt text](demo/new/eng/start2.jpg "My Meditation Time")
-
-## Tablet:
-
->![alt text](demo/tablette/myMeditationTime.png "My Meditation Time")
-
-## Computers:
-
-### Windows:
-
->![alt text](demo/desktop/windows/started.png "My Meditation Time")
-
-### Mac:
-
->![alt text](demo/desktop/mac/started.png "My Meditation Time")
-
-### Linux:
-
-**(Ubuntu in this example)**
-
->![alt text](demo/desktop/linux/started.png "My Meditation Time")
-
----
-
-# Install the application!
-
-:heavy_check_mark: You can simply install the application on any Windows, Mac or Linux mobile phone or computer.
-
->![alt text](demo/install1.jpg "My Meditation Time")
-
-
->Click on the banner that appears at the bottom of your phone screen!
-This message prompts you to install the application.
-
----
-### once this is done!
-
->![alt text](demo/install2.jpg "My Meditation Time")
-
->A window appears... click on install!
->
->This action will install the application package through the store (playStore for android for example)
-
->A message appears to inform you that the installation is in progress :heavy_check_mark:
->
->![alt text](demo/install3.jpg "My Meditation Time")
-
-### The application is now installed on your phone
-
->![alt text](demo/start1.jpg "My Meditation Time")
-
-## Menu For quick access.
-
->![alt text](demo/new/eng/menu.jpg "My Meditation Time")
-
-
----
-
-# Several levels.
-
->***There are 4 levels in the application***
->
->Each level changes the appearance of the application slightly and makes additional sounds appear in the presets section!
-
->![alt text](demo/levels/levels-explications-us.jpg "My Meditation Time")
-
-**This window is accessible by clicking on the badge at the top left of your screen (you need to have done at least one session to get the beginner badge)**
-
----
-
-## Appearance by level:
-
-### Beginner
-
->**Blue for the Beginner level!**
-
->![debutant](demo/levels/1-debutant.jpg)
----
-
-**:heavy_check_mark: 15 environmental sounds are available, such as beach, desert, forest, etc.**
-
->![debutant](demo/levels/sounds-debutant.jpg)
-
->:heavy_exclamation_mark: All these sounds are perfect for working on concentration, visualisation and breathing... The three pillars of your learning for beginners, or a nice mental walk for the more initiated!
-
----
-
-
->**The window that informs you of the level change**
-
->![debutant](demo/levels/2-new-level1.jpg)
-
-
-
-### Intermediate
-
->**purple colour for the intermediate level!**
-
->![debutant](demo/levels/3-intermediaire.jpg)
-
----
-
-**:heavy_check_mark: 9 musical mantras in Sanskrit are added, such as om namah shivaya, dhyan mantra, harekrishna flute, etc.**
-
->![intermediaire](demo/levels/sounds-intermed.jpg)
-
->:heavy_exclamation_mark: Mantras are well known to have benefits for the body and mind!
-
----
-
-
->**The window that informs you of the level change**
-
->![debutant](demo/levels/4-new-level2.jpg)
-
-
-
-### Advanced
-
->**Red colour for the advanced level!**
-
->![debutant](demo/levels/5-confirmed.jpg)
-
----
-
-**:heavy_check_mark: 9 tones aligned to a frequency are added, e.g. 174Hz, 285Hz, 396Hz, etc.**
-
->![Confirmed](demo/levels/sounds-confirmed.jpg)
-
->:heavy_exclamation_mark: All these melodies have virtues for the body and mind (each virtue is displayed in an information bubble when you click on a sound)
-
----
-
->**The window that informs you of the level change**
-
->![debutant](demo/levels/6-new-level3.jpg)
-
-
-#### Expert
-
->**Black colour for the Expert level!**
-
->![debutant](demo/levels/7-expert.jpg)
-
----
-
-**:heavy_check_mark: 9 new Tones aligned to a frequency are added, e.g. 714Hz, 852Hz, 963Hz, etc.**
-
->![Expert](demo/levels/expert-sound.png)
-
->:heavy_exclamation_mark: All these melodies have virtues for the body and mind (each virtue is displayed in an information bubble when you click on a sound)
-
----
-
-# Features
-
-## Why?
-
-**:heavy_exclamation_mark: In this section you will find some benefits of meditation:**
-
->13 benefits are listed, to better understand what meditation does to the body and mind.
-
-![alt text](demo/new/eng/why.jpg "My Meditation Time")
-
----
-
-## How?
-
-**:heavy_exclamation_mark:  In this section you will find some tips on how to practice meditation:**
-
->8 practical tips are presented here, in order to facilitate your daily practice.
-
-![alt text](demo/new/eng/how.jpg "My Meditation Time")
-
----
-
-## The presets
-
-
-**:heavy_exclamation_mark: In this section we will see the different presets present**
-
-![alt text](demo/new/eng/preset1.jpg "My Meditation Time")
-
->You can select a predefined time and then click on the "go to timer" button.
-
-![alt text](demo/new/eng/preset2.jpg "My Meditation Time")
-
->Alternatively, you can select a sound to accompany you during your meditation, then click on the 'go to timer' button.
-
-![alt text](demo/new/eng/preset3.jpg "My Meditation Time")
-
->Or select a sound and a preset time, then click on the "go to timer" button.
-
-![alt text](demo/new/eng/preset4.jpg "My Meditation Time")
-
----
-
-## The session
-
-**:heavy_exclamation_mark: Time Tracker : This is the time counter of the application**
-
->You can directly enter the personal duration you want, you will not have the possibility to define a sound by this way.
-
->***:heavy_exclamation_mark:When you enter a number, a Tibetan bowl sound is heard, which means that the app is ready for your session.***
-
-![alt text](demo/new/eng/first-session.jpg "My Meditation Time")
-
->If you want to set a sound, go to the presets section, select only the sound, not the duration, and then click the button. You will be able to set the duration you want afterwards (12 mins in this example).
-
-![alt text](demo/new/eng/session1.jpg "My Meditation Time")
-
->So when you start the timer, you will have a duration and a sound displayed on your screen ("12 mins" and "forest" in this example).
-
-![alt text](demo/new/eng/session2.jpg "My Meditation Time")
-
-
->***:heavy_exclamation_mark: When the timer stops, you will hear one another Tibetan bowl tone, which means that your session is over.***
-
----
-
-## Session history
-
-**:heavy_exclamation_mark: Session history**
-
->Once you have completed your first meditation session, you will have a "history" button that appears on the screen. (it takes at least one session for the button to appear)
-
-![alt text](demo/new/eng/histo1.jpg "My Meditation Time")
-
->By clicking on this button, you will see the history of all your sessions, ordered from the most recent to the oldest (in this example, there are only one session but there is no limit).
-
-![alt text](demo/levels/histo2-us.jpg "My Meditation Time")
-
----
-
-## Delete history.
-
-**:heavy_exclamation_mark: You can simply delete your history at any time**
-
->Click on the red button on the window... be careful, this action is irreversible, you can't go back!
-
-![alt text](demo/levels/resetHistory-us.jpg "My Meditation Time")
-
-
-
-## Share the application with your friends
-
-**You can quickly and easily share this application, here's how!**
-
-![alt text](demo/new/eng/share1.png "My Meditation Time")
-
-> Click on the "i" button at the bottom right of your screen...
-> then click on the "share" icon!
-
-![alt text](demo/new/eng/share2.png "My Meditation Time")
-
-> This will bring up a QrCode, which can be scanned to go to the web application address.
-
-
----
-
-## Uninstall the application!
-
-**:heavy_exclamation_mark: You can uninstall this app whenever you want, simply**
-
->leave your finger on the app's icon for a second or so, it starts dancing and a pop-up menu appears. click on Uninstall.
-
-![alt text](demo/uninstall1.jpg "My Meditation Time")
-
->A window will ask you if you really want to delete this application.
-
-![alt text](demo/uninstall2.jpg "My Meditation Time")
-
->Once this is done, a final message will appear to inform you that the app has been uninstalled.
-
-![alt text](demo/uninstall3.jpg "My Meditation Time")
-
-
----
-
-# compatibilities
-
-Compatibility of the app with browsers/phones:
-
-![alt text](demo/compatibility.png "My Meditation Time")
-
-
-# :bust_in_silhouette: Author
-
-- Conceived, designed and developed with :purple_heart: by Rodolphe Augusto
-
----
-
-# :large_blue_diamond: A word from the author
-
-Enjoy the World :smirk:
-
----
-
-# :sparkling_heart: Support the project
-
-I make almost everything I can open-source, and I try to accommodate anyone who needs help using these projects. Of course, this takes time. You can use this service for free.
-
-However, if you use this project and are satisfied with it, or if you just want to encourage me to continue creating : -.
-
-- Share the application and tell others about it :rocket:
-
-Thank you! :heart:
-
----
-
-# :scroll: Licence
-
-MIT
-
----
-
-# My other projects:
-
->### My Simple Tutorial Creator
->https://github.com/rodolphe37/my-simple-tutorial-creator
-
->### My Simple Cam
->https://github.com/rodolphe37/my-simple-cam-dektop-app
-
->### My SimpleTasks Manager (software version for Linux, Mac & Windows)
->https://github.com/rodolphe37/my-simple-tasks-manager-desktop-version
-
->### QRCode Tools
->https://github.com/rodolphe37/qr-code-tools
-
->### App for decrypt greenPass europe QRcode
->https://github.com/rodolphe37/qrcode-decoder
-
->### Css animation with Create React App base.
->https://github.com/rodolphe37/halloween2021-bat-tuto-youtube-video
-
->### My GitHub "open Sources" project
->https://github.com/rodolphe37/pwa-react-project
-
->### cra-template-github-my-profile
->https://github.com/rodolphe37/cra-template-github-my-profile
-
->### My Awesome Custom Alert
->https://github.com/rodolphe37/my-awesome-custom-alert
-
->### Geolocation starter app React-native
->https://github.com/rodolphe37/react-native_geolocation-tracker
-
->### Classic React Ultimate Messenger version repository (for open sources contributors)
->https://github.com/rodolphe37/rum-open-sources
-
->### React Ultimate Messenger template for React (create-react-app tools)
->https://github.com/rodolphe37/cra-react-ultimate-messenger
-
->### PWA React Ultimate Messenger template for React (create-react-app tools)
->https://github.com/rodolphe37/cra-pwa-react-ultimate-messenger
-
->### installation and initialization shell script for the PWA React Ultimate Messenger template
->https://github.com/rodolphe37/pwa-rum-install-pack
-
->### Upload-image-profil-component
->https://github.com/rodolphe37/Upload-image-profil-component
-
->### Jeux libres de droits "open Sources" - Memory Yoga Cards Game - Sort the Waste Game - Match 3 Yoga Game - Tetris Classic Game - Remake Earth Puzzle Game
->https://github.com/rodolphe37/install-games-repository
-
->### Administration template - React JS & react-admin
->https://github.com/rodolphe37/nfc-updates-front
-
-
->### Administration template Backend - Node & Express
->https://github.com/rodolphe37/nfc-updates-back
-
----
+Imagined, designed and developed with 💜 by **Rodolphe Augusto**. If the app does you good, the best support is to tell people about it. Namaste 🙏
