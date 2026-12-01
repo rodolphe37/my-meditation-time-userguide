@@ -1,4 +1,4 @@
-# User guide · My Meditation Time 2.2
+# User guide · My Meditation Time 2.3
 
 🇫🇷 [Version française](README.md) · 🌐 [Open the app](https://my-meditation-time.fr) · 🪷 [Website](https://my-meditation-time.org)
 
@@ -18,6 +18,7 @@ It runs in the browser of any phone, tablet or computer, and installs on the hom
   <li><a href="#learn">Learning to meditate</a></li>
   <li><a href="#kids">The kids' corner</a></li>
   <li><a href="#profile">Your profile and history</a></li>
+  <li><a href="#share">Sharing</a></li>
   <li><a href="#settings">Settings</a></li>
   <li><a href="#backup">Backup and changing devices</a></li>
   <li><a href="#reminder">The daily reminder</a></li>
@@ -143,7 +144,7 @@ Then tap **« Commencer »** (Start).
 
 ### At the end
 
-The bell rings and the « Séance terminée » (Session complete) screen appears, with your days in a row, your number of sessions and what is left before the next level. The session is added to your history.
+The bell rings and the « Séance terminée » (Session complete) screen appears, with your days in a row, your number of sessions and what is left before the next level. The session is added to your history. The **« Partager ma séance »** (Share my session) button turns it into a nice image to post (see [Sharing](#share)).
 
 When a session takes you past a milestone, a celebration shows your **new level** and the sounds it unlocks.
 
@@ -243,9 +244,9 @@ They were all carefully chosen and are suitable for children. They are hosted by
 The **« Profil »** (Profile) gathers everything about you:
 
 - **Your photo** (tap the circle to add one; it stays on your device) and **your first name**.
-- **« Partager »** (Share): send the app to your friends and family.
+- **« Inviter »** (Invite): introduce the app to your friends and family (see [Sharing](#share)).
 - **« Emblème »** (Emblem): pick one of 31 emblems to show in the home screen sky.
-- **« Statistiques »** (Statistics): number of sessions, total time, current and best streak, first and last session dates, share of sessions with a sound.
+- **« Statistiques »** (Statistics): number of sessions, total time, current and best streak, first and last session dates, share of sessions with a sound. The **« Partager »** (Share) button next to the heading turns them into an image.
 - **Levels** and **badges** (see [Levels and badges](#progress)).
 
 At the top of the screen, **« Historique »** (History) lists all your sessions, newest first and grouped by month: date, time, sound and duration.
@@ -255,6 +256,41 @@ At the top of the screen, **« Historique »** (History) lists all your sessions
   <figure><img src="images/emblemes.webp" alt="Choosing one of 31 emblems" loading="lazy"><figcaption>31 emblems to choose from</figcaption></figure>
   <figure><img src="images/historique.webp" alt="Session history grouped by month" loading="lazy"><figcaption>The history</figcaption></figure>
 </div>
+
+<a id="share"></a>
+
+## Sharing
+
+### Introducing the app to someone
+
+Tap **« Inviter »** (Invite) in your profile, or **« Faire découvrir l'app »** (Introduce the app) in Settings → « À propos ».
+
+- **On a phone**, **« Partager le lien… »** (Share the link) opens your phone's share menu: WhatsApp, SMS, Messenger, email… For someone next to you, **« Afficher le QR code »** (Show the QR code): they just scan it with their camera.
+- **On a computer**, the QR code is shown straight away: scan it with your phone to open the app there.
+- **« Ou directement »** (Or directly): WhatsApp, SMS, Mail, Telegram, Facebook and X buttons prepare the message with the link, and **« Copier le lien »** (Copy link) puts it on the clipboard.
+
+<div class="shots">
+  <figure><img src="images/partage-app.webp" alt="Introduce the app sheet with the Share the link button and apps" loading="lazy"><figcaption>Introducing the app</figcaption></figure>
+  <figure><img src="images/partage-app-qr.webp" alt="QR code to my-meditation-time.fr" loading="lazy"><figcaption>The QR code to scan</figcaption></figure>
+</div>
+
+### Sharing a session or your statistics
+
+At the end of a session, tap **« Partager ma séance »** (Share my session); in your profile, **« Partager »** (Share) next to « Statistiques ». The app creates an image in the colours of your level. It shows the session length (or your total time), your streak, your number of sessions, your badges and the app's link.
+
+1. Pick the format: **« Publication »** (Post, for the Instagram or Facebook feed) or **Story** (full-screen vertical).
+2. Tap **« Partager l'image… »** (Share the image): on a phone, the share menu offers your apps (Instagram, WhatsApp, Facebook…).
+3. Or **« Enregistrer l'image »** (Save the image) to post it later from your gallery. On a computer, you can also copy it and paste it into a message.
+
+Below the image, **« Publier un message »** (Post a message) prepares a message with a link to the app, without the image, on WhatsApp, SMS, Mail, Telegram, Facebook or X.
+
+<div class="shots">
+  <figure><img src="images/partage-seance.webp" alt="Share my session, post-format image" loading="lazy"><figcaption>A session, as a post</figcaption></figure>
+  <figure><img src="images/partage-story.webp" alt="Share my session, story-format image" loading="lazy"><figcaption>Or as a story</figcaption></figure>
+  <figure><img src="images/partage-stats.webp" alt="Share my statistics with the total time" loading="lazy"><figcaption>Your statistics</figcaption></figure>
+</div>
+
+> **Nothing is sent to a server**: the image is made on your phone, and neither your first name nor your photo appear on it. You choose where to post it.
 
 <a id="settings"></a>
 
@@ -272,7 +308,7 @@ Open them from your profile (**« Paramètres »** button, top right).
 | **« Profil »** (Profile) | Your first name and photo. |
 | **« Sauvegarde »** (Backup) | The encrypted [automatic backup](#backup). |
 | **« Données »** (Data) | Export your history to a file, import a backup (without duplicates), clear the history. |
-| **« À propos »** (About) | The installed version, this guide and the author. |
+| **« À propos »** (About) | The installed version, introducing the app, this guide and the author. |
 
 <div class="shots">
   <figure><img src="images/parametres.webp" alt="Settings, appearance and application" loading="lazy"><figcaption>Appearance</figcaption></figure>
@@ -353,6 +389,9 @@ It cannot be recovered: the backup is encrypted and only this code opens it. If 
 
 **Are my sessions sent anywhere?**
 No, unless you turn on the backup, which is then encrypted on the device. All the details are in the [legal notice](https://my-meditation-time.org/mentions-legales).
+
+**How do I introduce the app to a friend?**
+Profile → **« Inviter »** (Invite): send them the link in a message or let them scan the QR code (see [Sharing](#share)).
 
 **How can I get in touch?**
 Through the contact form on the [website](https://my-meditation-time.org/#contact).
