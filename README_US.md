@@ -1,4 +1,4 @@
-# User guide · My Meditation Time 2.3
+# User guide · My Meditation Time 2.6
 
 🇫🇷 [Version française](README.md) · 🌐 [Open the app](https://my-meditation-time.fr) · 🪷 [Website](https://my-meditation-time.org)
 
@@ -123,7 +123,7 @@ Tap **Méditer** (on the home screen or the lotus in the bottom bar) to open « 
 - **« Durée »** (Duration): from 1 to 120 minutes. Use the − and + buttons, the slider, or a ready-made duration (3 to 60 min).
 - **« Son d'ambiance »** (Ambient sound): tap the row to pick a sound from the library, or the cross to meditate in silence.
 - **« Affichage »** (Display): « Temps restant » (time left, a countdown) or « Pourcentage » (percentage of the session completed).
-- **« Cloche de fin »** (End bell): a soft sound marks the end of the session.
+- **« Cloche de séance »** (Session bell): a soft sound marks the start and the end of the session.
 
 Then tap **« Commencer »** (Start).
 
@@ -300,10 +300,10 @@ Open them from your profile (**« Paramètres »** button, top right).
 
 | Section | What you can set |
 |---|---|
-| **« Apparence »** (Appearance) | **Auto** theme (follows your phone), **« Clair »** (Light) or **« Sombre »** (Dark), and the home screen emblem. |
+| **« Apparence »** (Appearance) | **Auto** theme (follows your phone), **« Clair »** (Light) or **« Sombre »** (Dark), the home screen emblem and the language: **Français**, **English**, or **Auto** (from the address: my-meditation-time.fr in French, my-meditation-time.us in English). |
 | **« Application »** | Install the app, if not done yet. |
 | **« Rappels »** (Reminders) | The [daily reminder](#reminder). |
-| **« Séance »** (Session) | Default duration, timer display, end bell and sound volume. |
+| **« Séance »** (Session) | Default duration, timer display, session bell and sound volume. |
 | **« Confort »** (Comfort) | Vibrations (light haptic feedback), reduced motion (for people sensitive to movement), loading screen at startup. |
 | **« Profil »** (Profile) | Your first name and photo. |
 | **« Sauvegarde »** (Backup) | The encrypted [automatic backup](#backup). |
@@ -375,8 +375,8 @@ Yes, completely: no purchase, no subscription, no ads, no account.
 **Does the app work without internet?**
 Yes. Once opened a first time, everything works offline, even in airplane mode. Only the kids' corner (YouTube videos), the backup and the daily reminder need a connection.
 
-**I can't hear the end bell.**
-Check that « Cloche de fin » (End bell) is on (Settings → « Séance »), that your phone volume is up, and on iPhone that silent mode is off.
+**I can't hear the bell.**
+Check that « Cloche de séance » (Session bell) is on (Settings → « Séance »), that your phone volume is up, and on iPhone that silent mode is off.
 
 **My phone goes to sleep during a session.**
 The app keeps the screen on for the whole session. If it still happens, check that battery saver is off, or update your browser.
