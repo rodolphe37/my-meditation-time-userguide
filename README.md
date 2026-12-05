@@ -1,4 +1,4 @@
-# Guide d'utilisation · My Meditation Time 2.3
+# Guide d'utilisation · My Meditation Time 2.6
 
 🇬🇧 [English version](README_US.md) · 🌐 [Ouvrir l'application](https://my-meditation-time.fr) · 🪷 [Le site](https://my-meditation-time.org)
 
@@ -121,7 +121,7 @@ Touchez **Méditer** (sur l'accueil ou le lotus de la barre du bas) pour ouvrir 
 - **Durée** : de 1 à 120 minutes. Utilisez les boutons − et +, la réglette, ou une durée toute prête (de 3 à 60 min).
 - **Son d'ambiance** : touchez la ligne pour choisir un son dans la bibliothèque, ou la croix pour méditer en silence.
 - **Affichage** : « Temps restant » (un compte à rebours) ou « Pourcentage » (la part de la séance accomplie).
-- **Cloche de fin** : un son doux marque la fin de la séance.
+- **Cloche de séance** : un son doux marque le début et la fin de la séance.
 
 Touchez ensuite **Commencer**.
 
@@ -298,10 +298,10 @@ Ouvrez-les depuis le profil (bouton **Paramètres** en haut à droite).
 
 | Rubrique | Ce que vous pouvez régler |
 |---|---|
-| **Apparence** | Thème **Auto** (suit le réglage du téléphone), **Clair** ou **Sombre**, et l'emblème de l'accueil. |
+| **Apparence** | Thème **Auto** (suit le réglage du téléphone), **Clair** ou **Sombre**, l'emblème de l'accueil et la langue : **Français**, **English**, ou **Auto** (selon l'adresse : my-meditation-time.fr en français, my-meditation-time.us en anglais). |
 | **Application** | Installer l'app, si ce n'est pas déjà fait. |
 | **Rappels** | Le [rappel du jour](#rappels). |
-| **Séance** | La durée proposée, l'affichage du minuteur, la cloche de fin et le volume des sons. |
+| **Séance** | La durée proposée, l'affichage du minuteur, la cloche de séance et le volume des sons. |
 | **Confort** | Vibrations (retours tactiles légers), animations réduites (pour les personnes sensibles au mouvement), écran de chargement à l'ouverture. |
 | **Profil** | Votre prénom et votre photo. |
 | **Sauvegarde** | La [sauvegarde automatique](#sauvegarde) chiffrée. |
@@ -373,8 +373,8 @@ Oui, entièrement : pas d'achat, pas d'abonnement, pas de publicité, pas de com
 **L'application fonctionne-t-elle sans internet ?**
 Oui. Une fois ouverte une première fois, tout fonctionne hors ligne, même en mode avion. Seuls l'espace enfants (vidéos YouTube), la sauvegarde et le rappel du jour ont besoin du réseau.
 
-**Je n'entends pas la cloche de fin.**
-Vérifiez que « Cloche de fin » est activée (Paramètres → Séance), que le volume du téléphone est monté, et sur iPhone que le mode silencieux n'est pas activé.
+**Je n'entends pas la cloche.**
+Vérifiez que « Cloche de séance » est activée (Paramètres → Séance), que le volume du téléphone est monté, et sur iPhone que le mode silencieux n'est pas activé.
 
 **Mon téléphone se met en veille pendant la séance.**
 L'application garde l'écran allumé pendant toute la séance. Si cela arrive quand même, vérifiez que le mode économie d'énergie n'est pas activé, ou mettez à jour votre navigateur.
